@@ -88,3 +88,8 @@ tools/mock-sunshine/.generated/
 app/nonRoot/release/baselineProfiles/
 
 !docs/resolution-hot-switch.md
+
+# A Nix development shell through direnv.
+.direnv/
+# The audio-haptics SDK the build takes, cloned by the development shell.
+.deps/
